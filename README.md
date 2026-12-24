@@ -1,1 +1,1 @@
-# tokare-auto-like-tool
+# 東カレデートで、足跡をつけながらいいねを自動で送るChrome拡張

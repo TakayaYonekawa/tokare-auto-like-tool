@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<!-- Copyright (c) 2026 Sense. All rights reserved. -->
+<html lang="ja">
+	<head>
+		<meta charset="UTF-8">
+		<title>東カレいいねツール</title>
+		<link rel="stylesheet" href="popup.css">
+	</head>
+
+	<body>
+		<div id="app">
+			<h1>東カレ自動いいねツール</h1>
+			<table class="main-table-view">
+				<tbody>
+					<tr>
+						<td>「オンライン」にいいね</td>
+						<td align="center"><input type="checkbox" name="online" value="1" class="lcs_check" autocomplete="off"/></td>
+					</tr>
+					<tr>
+						<td>「24時間以内」にいいね</td>
+						<td  align="center"><input type="checkbox" name="recentLogin" value="1" class="lcs_check" autocomplete="off"/></td>
+					</tr>
+					<tr>
+						<td>「New」にいいね</td>
+						<td  align="center"><input type="checkbox" name="newUser" value="1" class="lcs_check" autocomplete="off"/></td>
+					</tr>
+					<tr>
+						<td>「オンライン」「24時間以内」「New」以外にもいいね</td>
+						<td  align="center"><input type="checkbox" name="otherUser" value="1" class="lcs_check" autocomplete="off"/></td>
+					</tr>
+					<tr>
+						<td colspan="2" class="section-label-text">メッセージ</td>
+					</tr>
+					<tr>
+						<td>「オンライン」にメッセージ</td>
+						<td align="center"><input type="checkbox" name="messageOnline" value="1" class="lcs_check" autocomplete="off"/></td>
+					</tr>
+					<tr>
+						<td>「24時間以内」にメッセージ</td>
+						<td align="center"><input type="checkbox" name="messageRecentLogin" value="1" class="lcs_check" autocomplete="off"/></td>
+					</tr>
+					<tr>
+						<td>「New」にメッセージ</td>
+						<td align="center"><input type="checkbox" name="messageNewUser" value="1" class="lcs_check" autocomplete="off"/></td>
+					</tr>
+					<tr>
+						<td>「オンライン」「24時間以内」「New」以外にもメッセージ</td>
+						<td align="center"><input type="checkbox" name="messageOtherUser" value="1" class="lcs_check" autocomplete="off"/></td>
+					</tr>
+					<tr>
+						<td colspan="2" class="message-text-wrap"><textarea class="message-text-box" name="messageText" rows="4">はじめまして、たかやと言います。
+写真の髪型似合ってますね☺️</textarea></td>
+					</tr>
+					<tr>
+					<td>自動停止</td>
+					<td  align="center"><input type="number" min="0" max="99999" class="limit-count-box" name="limitCount" value="1000"/>足跡</td>
+					</tr>
+				</tbody>
+			</table>
+			<input type='button' id='start-button' value='開始'>
+		</div>
+		<script src='jquery-3.4.0.min.js'></script>
+		<script src='lc_switch.min.js'></script>
+		<script src='popup.js'></script>
+	</body>
+</html>
