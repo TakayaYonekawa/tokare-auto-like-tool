@@ -152,7 +152,7 @@ async function online_like(param) {
         if (actionLink) {
           actionLink.click();
           if (actionLabel === 'メッセージ') {
-            const fallbackText = 'はじめまして、たかやと言います。\n写真の髪型似合ってますね☺️';
+            const fallbackText = 'はじめまして、〇〇と言います。\n写真の髪型似合ってますね☺️';
             const messageText = typeof param.messageText === 'string' ? param.messageText : fallbackText;
             function elementVisible(node) {
               if (!node) {
@@ -273,7 +273,7 @@ let savedParam = {
   messageRecentLogin: false,
   messageNewUser: false,
   messageOtherUser: false,
-  messageText: 'はじめまして、たかやと言います。\n写真の髪型似合ってますね☺️',
+  messageText: 'はじめまして、〇〇と言います。\n写真の髪型似合ってますね☺️',
   limitCount: 1000
 };
 
